@@ -7,9 +7,6 @@ that share one durable cloud computer.**
 > up called, it must not use "Grok", "Grok Bot", or xAI/SpaceXAI/Anysphere branding: Apache-2.0 §6
 > grants patent and copyright, explicitly **not** trademark.
 
-**Companion documents:** [`RECON.md`](RECON.md) (what Grok Bot is, all evidence) ·
-[`PROTOCOL.md`](PROTOCOL.md) (the Computer Hub wire protocol, extracted from source).
-
 ---
 
 ## 1. The one-paragraph thesis
